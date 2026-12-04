@@ -32,6 +32,9 @@ The robot can walk forward and backward, move each arm, dance and play sounds. I
 | 1 | 7.4 V lithium battery + on/off switch |
 | — | 3D-printed PLA parts |
 
+<img width="192" height="256" alt="piezas" src="https://github.com/user-attachments/assets/35e0bcb6-dd3f-4d90-8d34-dc27bcdfe51e" />
+
+
 ## Remote control commands
 
 | Button action | Robot behavior |
@@ -42,6 +45,9 @@ The robot can walk forward and backward, move each arm, dance and play sounds. I
 | Right arm | Moves the right arm |
 | Dance | Runs the dance routine |
 | Sound | Plays a sound |
+
+<img width="124" height="264" alt="Picture1" src="https://github.com/user-attachments/assets/a580d9fb-15fa-44a6-840a-de448874553e" />
+
 
 ## Test results
 
