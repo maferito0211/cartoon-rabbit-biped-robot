@@ -4,7 +4,7 @@ A remote-controlled biped robot with a cartoon rabbit design, built as a first-y
 
 The robot can walk forward and backward, move each arm, dance and play sounds. Its walking mechanism and lower body are based on the open-source [Otto DIY](https://www.ottodiy.com) robot. I designed the head in SolidWorks, and all parts were 3D printed in PLA.
 
-<img width="848" height="1037" alt="bugs bunny" src="https://github.com/user-attachments/assets/f5e32942-494b-430e-be01-5b2cdbf7c77b" />
+<img height="848" alt="bugs bunny" src="https://github.com/user-attachments/assets/f5e32942-494b-430e-be01-5b2cdbf7c77b" />
 
 
 ## Specifications
